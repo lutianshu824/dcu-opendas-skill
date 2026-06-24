@@ -25,7 +25,8 @@ API = ("https://developer.sourcefind.cn/codes/api/v4/groups/OpenDAS/projects"
        "?per_page=100&include_subgroups=true&order_by=name&sort=asc&page=")
 RAW = "https://developer.sourcefind.cn/codes/OpenDAS/{path}/-/raw/{br}/{f}"
 BRANCHES = ("main", "master", "develop")
-FILES = ("README.md", "readme.md", "README_cn.md", "README.zh.md")
+FILES = ("README.md", "readme.md", "README_cn.md", "README_zh.md", "README_en.md",
+         "README.zh.md", "docs/install.md", "docs/Installation_dcu.md", "INSTALL.md")
 DTK_RE = re.compile(r"DTK\D{0,8}(\d{2}\.\d{2}(?:\.\d+)?)", re.I)
 
 
@@ -33,12 +34,13 @@ def norm(s):
     return re.sub(r"[^a-z0-9一-鿿]", "", s.lower())
 
 
-def fetch_readme(path):
-    for br in BRANCHES:
+def fetch_readme(path, branch=None):
+    brs = ([branch] if branch else []) + [b for b in BRANCHES if b != branch]
+    for br in brs:
         for f in FILES:
             try:
                 t = get_text(RAW.format(path=path, br=br, f=f), timeout=20)
-                if t and len(t) > 50 and "redirected" not in t[:120]:
+                if t and len(t) > 40 and "redirected" not in t[:120] and "sign_in" not in t[:200]:
                     return t
             except Exception:
                 continue
@@ -60,13 +62,14 @@ def load_live():
                 "id": r["id"], "name": r["name"], "path": r["path"], "url": r["web_url"],
                 "desc": (r.get("description") or "").replace("\n", " ").strip(),
                 "updated": r["last_activity_at"][:10],
+                "branch": r.get("default_branch") or "main",
                 "clone": f'https://developer.sourcefind.cn/codes/{r["path_with_namespace"]}.git',
             })
         if len(data) < 100:
             break
-    # 并发抓各库 README，抽 DTK 版本
+    # 并发抓各库 README（优先 default_branch），抽 DTK 版本
     def work(r):
-        md = fetch_readme(r["path"])
+        md = fetch_readme(r["path"], r.pop("branch", None))
         r["dtk"] = parse_dtk(md)
         return r
     with ThreadPoolExecutor(max_workers=12) as ex:

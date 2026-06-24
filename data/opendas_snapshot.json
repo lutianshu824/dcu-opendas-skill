@@ -1,937 +1,871 @@
 [
 {
-"id": 2369,
 "name": "aiter",
 "path": "aiter",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/aiter",
 "desc": "",
 "updated": "2026-06-04",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/aiter.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/aiter.git"
 },
 {
-"id": 15413,
 "name": "analyzer_model_tools",
 "path": "AnalyzerModelTools",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/AnalyzerModelTools",
 "desc": "",
 "updated": "2026-06-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/AnalyzerModelTools.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/AnalyzerModelTools.git"
 },
 {
-"id": 190,
 "name": "apex",
 "path": "apex",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/apex",
 "desc": "",
 "updated": "2025-09-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/apex.git",
 "dtk": [
 "23.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/apex.git"
 },
 {
-"id": 1011,
 "name": "AutoAWQ",
 "path": "autoawq",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq",
 "desc": "",
 "updated": "2024-10-24",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq.git",
 "dtk": [
 "24.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq.git"
 },
 {
-"id": 1009,
 "name": "AutoAWQ_kernels",
 "path": "autoawq_kernels",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq_kernels",
 "desc": "",
 "updated": "2026-03-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq_kernels.git",
 "dtk": [
 "24.04.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autoawq_kernels.git"
 },
 {
-"id": 1010,
 "name": "AutoGPTQ",
 "path": "autogptq",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/autogptq",
 "desc": "",
 "updated": "2024-11-28",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autogptq.git",
 "dtk": [
 "24.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/autogptq.git"
 },
 {
-"id": 238,
 "name": "bitsandbytes",
 "path": "bitsandbytes",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/bitsandbytes",
 "desc": "",
 "updated": "2026-06-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/bitsandbytes.git",
 "dtk": [
 "22.10.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/bitsandbytes.git"
 },
 {
-"id": 160,
 "name": "ColossalAI",
 "path": "colossalai",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/colossalai",
 "desc": "",
 "updated": "2025-05-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/colossalai.git",
-"dtk": []
+"dtk": [
+"23.10"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/colossalai.git"
 },
 {
-"id": 1559,
 "name": "cubvh",
 "path": "cubvh",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/cubvh",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/cubvh.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/cubvh.git"
 },
 {
-"id": 15301,
 "name": "cutlass_3.2.1",
 "path": "cutlass_3.2.1",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/cutlass_3.2.1",
 "desc": "",
 "updated": "2026-06-12",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/cutlass_3.2.1.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/cutlass_3.2.1.git"
 },
 {
-"id": 1548,
 "name": "d2go",
 "path": "d2go",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/d2go",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/d2go.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/d2go.git"
 },
 {
-"id": 1856,
 "name": "DataFlow",
 "path": "dataflow",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dataflow",
 "desc": "",
 "updated": "2025-12-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dataflow.git",
 "dtk": [
 "25.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dataflow.git"
 },
 {
-"id": 1577,
 "name": "dcnv3",
 "path": "dcnv3",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dcnv3",
 "desc": "",
 "updated": "2025-06-05",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dcnv3.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dcnv3.git"
 },
 {
-"id": 1495,
 "name": "dcu_env_check",
 "path": "dcu_env_check",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dcu_env_check",
 "desc": "",
 "updated": "2026-05-27",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dcu_env_check.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dcu_env_check.git"
 },
 {
-"id": 15343,
 "name": "DeepEP",
 "path": "DeepEP",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/DeepEP",
 "desc": "",
 "updated": "2026-06-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/DeepEP.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/DeepEP.git"
 },
 {
-"id": 138,
 "name": "deepspeed",
 "path": "deepspeed",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/deepspeed",
 "desc": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
 "updated": "2024-01-21",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/deepspeed.git",
 "dtk": [
 "23.10"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/deepspeed.git"
 },
 {
-"id": 518,
 "name": "detectron2",
 "path": "detectron2",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/detectron2",
 "desc": "",
 "updated": "2025-05-30",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/detectron2.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/detectron2.git"
 },
 {
-"id": 226,
 "name": "dgl",
 "path": "dgl",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dgl",
 "desc": "",
 "updated": "2026-01-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dgl.git",
 "dtk": [
 "22.10"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dgl.git"
 },
 {
-"id": 725,
 "name": "diffusers",
 "path": "diffusers",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/diffusers",
 "desc": "Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and even 3D structures of molecules.",
 "updated": "2024-09-11",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/diffusers.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/diffusers.git"
 },
 {
-"id": 198,
 "name": "dlib",
 "path": "dlib",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dlib",
 "desc": "Dlib is a modern C++ toolkit containing machine learning algorithms and tools for creating complex software in C++ to solve real world problems. See http://dlib.net for the main project documentation and API reference.",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dlib.git",
-"dtk": []
+"dtk": [
+"23.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dlib.git"
 },
 {
-"id": 1682,
 "name": "DRTK",
 "path": "drtk",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/drtk",
 "desc": "",
 "updated": "2025-07-25",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/drtk.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/drtk.git"
 },
 {
-"id": 1594,
 "name": "dynamo",
 "path": "dynamo",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/dynamo",
 "desc": "",
 "updated": "2026-05-28",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dynamo.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/dynamo.git"
 },
 {
-"id": 1439,
 "name": "EasyR1",
 "path": "EasyR1",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/EasyR1",
 "desc": "高效易用的多模态强化学习训练框架",
 "updated": "2025-08-01",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/EasyR1.git",
 "dtk": [
 "25.04.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/EasyR1.git"
 },
 {
-"id": 659,
 "name": "fairscale",
 "path": "fairscale",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fairscale",
 "desc": "",
 "updated": "2025-09-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fairscale.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fairscale.git"
 },
 {
-"id": 1108,
 "name": "Faiss",
 "path": "faiss",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/faiss",
 "desc": "",
 "updated": "2024-11-21",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/faiss.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/faiss.git"
 },
 {
-"id": 1756,
 "name": "FAST-RNNT",
 "path": "fast_rnnt",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fast_rnnt",
 "desc": "",
 "updated": "2025-09-29",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fast_rnnt.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fast_rnnt.git"
 },
 {
-"id": 157,
 "name": "FastFold",
 "path": "fastfold",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fastfold",
 "desc": "",
 "updated": "2025-05-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastfold.git",
-"dtk": []
+"dtk": [
+"23.10"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastfold.git"
 },
 {
-"id": 402,
 "name": "fastllm",
 "path": "fastllm",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fastllm",
 "desc": "",
 "updated": "2024-05-14",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastllm.git",
 "dtk": [
 "23.10.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastllm.git"
 },
 {
-"id": 201,
 "name": "FastMoE",
 "path": "fastmoe",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fastmoe",
 "desc": "",
 "updated": "2026-03-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastmoe.git",
 "dtk": [
 "22.10"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastmoe.git"
 },
 {
-"id": 1466,
 "name": "fastpt",
 "path": "fastpt",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/fastpt",
 "desc": "",
 "updated": "2026-06-18",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastpt.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/fastpt.git"
 },
 {
-"id": 2621,
 "name": "flash-attention",
 "path": "flash-attention",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/flash-attention",
 "desc": "",
 "updated": "2026-06-12",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/flash-attention.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/flash-attention.git"
 },
 {
-"id": 15366,
 "name": "FlashMLA",
 "path": "flashmla",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/flashmla",
 "desc": "",
 "updated": "2026-06-08",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/flashmla.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/flashmla.git"
 },
 {
-"id": 1110,
 "name": "FunASR",
 "path": "funasr",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/funasr",
 "desc": "FunASR是阿里开源的语音识别框架，可支持语音模型的微调和推理",
 "updated": "2024-12-07",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/funasr.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/funasr.git"
 },
 {
-"id": 1734,
 "name": "Graphormer",
 "path": "graphormer",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/graphormer",
 "desc": "Graphormer 是一个深度学习软件包，它能让研究人员和开发人员为分子建模任务训练自定义模型。",
 "updated": "2025-09-12",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/graphormer.git",
 "dtk": [
 "24.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/graphormer.git"
 },
 {
-"id": 1885,
 "name": "hytlass",
 "path": "hytlass",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/hytlass",
 "desc": "",
 "updated": "2026-01-29",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/hytlass.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/hytlass.git"
 },
 {
-"id": 1585,
 "name": "Kimi-Audio",
 "path": "kimi-audio",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/kimi-audio",
 "desc": "",
 "updated": "2025-06-07",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/kimi-audio.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/kimi-audio.git"
 },
 {
-"id": 1468,
 "name": "ktransformers",
 "path": "ktransformers",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/ktransformers",
 "desc": "",
 "updated": "2026-03-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/ktransformers.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/ktransformers.git"
 },
 {
-"id": 937,
 "name": "lietorch",
 "path": "lietorch",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/lietorch",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lietorch.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lietorch.git"
 },
 {
-"id": 1887,
 "name": "LightX2V",
 "path": "lightx2v",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/lightx2v",
 "desc": "",
 "updated": "2025-12-15",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lightx2v.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lightx2v.git"
 },
 {
-"id": 836,
 "name": "LLaMA-Factory",
 "path": "llama-factory",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/llama-factory",
 "desc": "LLaMA Factory是一个大语言模型训练和推理的框架，支持了魔搭社区（ModelScope）的模型和数据集资源。它允许用户通过内置的Web UI灵活定制100多个LLMs的微调，而无需编写代码。",
 "updated": "2026-05-09",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/llama-factory.git",
 "dtk": [
 "26.04",
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/llama-factory.git"
 },
 {
-"id": 1086,
 "name": "llama.cpp",
 "path": "llama.cpp",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/llama.cpp",
 "desc": "",
 "updated": "2025-04-01",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/llama.cpp.git",
 "dtk": [
 "24.04.3"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/llama.cpp.git"
 },
 {
-"id": 458,
 "name": "Lmdeploy",
 "path": "lmdeploy",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/lmdeploy",
 "desc": "",
 "updated": "2024-12-27",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lmdeploy.git",
 "dtk": [
 "23.10"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/lmdeploy.git"
 },
 {
-"id": 1523,
 "name": "maskrcnn",
 "path": "maskrcnn",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/maskrcnn",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/maskrcnn.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/maskrcnn.git"
 },
 {
-"id": 15417,
 "name": "migraphx_acc_verify",
 "path": "migraphx_acc_verify",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/migraphx_acc_verify",
 "desc": "",
 "updated": "2026-06-18",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/migraphx_acc_verify.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/migraphx_acc_verify.git"
 },
 {
-"id": 1467,
 "name": "milvus",
 "path": "milvus",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/milvus",
 "desc": "",
 "updated": "2025-03-21",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/milvus.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/milvus.git"
 },
 {
-"id": 1436,
 "name": "MLAttention",
 "path": "MLAttention",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/MLAttention",
 "desc": "",
 "updated": "2025-02-26",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/MLAttention.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/MLAttention.git"
 },
 {
-"id": 156,
 "name": "MMCV",
 "path": "mmcv",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmcv",
 "desc": "",
 "updated": "2025-12-08",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmcv.git",
-"dtk": []
+"dtk": [
+"23.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmcv.git"
 },
 {
-"id": 1632,
 "name": "mmdeploy",
 "path": "mmdeploy",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmdeploy",
 "desc": "",
 "updated": "2025-06-25",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmdeploy.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmdeploy.git"
 },
 {
-"id": 1543,
 "name": "mmdetection3d",
 "path": "mmdetection3d",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmdetection3d",
 "desc": "",
 "updated": "2025-07-16",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmdetection3d.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmdetection3d.git"
 },
 {
-"id": 1619,
 "name": "mmgeneration",
 "path": "mmgeneration",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmgeneration",
 "desc": "",
 "updated": "2025-06-16",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmgeneration.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmgeneration.git"
 },
 {
-"id": 1630,
 "name": "mmpretrain",
 "path": "mmpretrain",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain",
 "desc": "",
 "updated": "2025-06-24",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain.git"
 },
 {
-"id": 972,
 "name": "MMPretrain-MMCV",
 "path": "mmpretrain-mmcv",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain-mmcv",
 "desc": "",
 "updated": "2024-09-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain-mmcv.git",
 "dtk": [
 "24.04.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/mmpretrain-mmcv.git"
 },
 {
-"id": 1763,
 "name": "nerfacc",
 "path": "nerfacc",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/nerfacc",
 "desc": "",
 "updated": "2025-09-30",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/nerfacc.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/nerfacc.git"
 },
 {
-"id": 728,
 "name": "ollama",
 "path": "ollama",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/ollama",
 "desc": "",
 "updated": "2026-01-27",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/ollama.git",
 "dtk": [
 "24.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/ollama.git"
 },
 {
-"id": 188,
 "name": "Oneflow",
 "path": "oneflow",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/oneflow",
 "desc": "",
 "updated": "2024-09-07",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/oneflow.git",
-"dtk": []
+"dtk": [
+"23.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/oneflow.git"
 },
 {
-"id": 714,
 "name": "opencompass",
 "path": "opencompass",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/opencompass",
 "desc": "",
 "updated": "2024-08-16",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/opencompass.git",
-"dtk": []
+"dtk": [
+"24.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/opencompass.git"
 },
 {
-"id": 1502,
 "name": "OpenCV-python",
 "path": "opencv-python",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/opencv-python",
 "desc": "",
 "updated": "2025-05-17",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/opencv-python.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/opencv-python.git"
 },
 {
-"id": 158,
 "name": "OpenFold",
 "path": "openfold",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/openfold",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openfold.git",
-"dtk": []
+"dtk": [
+"23.10"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openfold.git"
 },
 {
-"id": 1451,
 "name": "OpenManus",
 "path": "openmanus",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/openmanus",
 "desc": "",
 "updated": "2025-03-31",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openmanus.git",
 "dtk": [
 "24.04.3"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openmanus.git"
 },
 {
-"id": 1551,
 "name": "OpenPCDet",
 "path": "openpcdet",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/openpcdet",
 "desc": "",
 "updated": "2025-06-07",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openpcdet.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/openpcdet.git"
 },
 {
-"id": 170,
 "name": "Paddle",
 "path": "paddle",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/paddle",
 "desc": "Paddle based on DCU",
 "updated": "2024-05-28",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/paddle.git",
 "dtk": [
 "23.10",
 "23.04.1",
 "22.10.1"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/paddle.git"
 },
 {
-"id": 1215,
 "name": "Pai-Megatron-Patch",
 "path": "pai-megatron-patch",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/pai-megatron-patch",
 "desc": "",
 "updated": "2025-01-09",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pai-megatron-patch.git",
 "dtk": [
 "24.04.3"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pai-megatron-patch.git"
 },
 {
-"id": 1549,
 "name": "pydensecrf",
 "path": "pydensecrf",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/pydensecrf",
 "desc": "",
 "updated": "2025-06-03",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pydensecrf.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pydensecrf.git"
 },
 {
-"id": 1681,
 "name": "pyg_autoscale",
 "path": "pyg_autoscale",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/pyg_autoscale",
 "desc": "",
 "updated": "2025-07-25",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pyg_autoscale.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pyg_autoscale.git"
 },
 {
-"id": 1758,
 "name": "Pytorch-Encoding",
 "path": "pytorch-encoding",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch-encoding",
 "desc": "",
 "updated": "2025-11-06",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch-encoding.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch-encoding.git"
 },
 {
-"id": 546,
 "name": "pytorch3d",
 "path": "pytorch3d",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch3d",
 "desc": "",
 "updated": "2025-09-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch3d.git",
-"dtk": []
+"dtk": [
+"23.10"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/pytorch3d.git"
 },
 {
-"id": 1755,
 "name": "RODNet",
 "path": "rodnet",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/rodnet",
 "desc": "",
 "updated": "2025-09-28",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/rodnet.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/rodnet.git"
 },
 {
-"id": 1550,
 "name": "SparseConvNet",
 "path": "sparseconvnet",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/sparseconvnet",
 "desc": "",
 "updated": "2025-06-05",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/sparseconvnet.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/sparseconvnet.git"
 },
 {
-"id": 660,
 "name": "text-generation-inference",
 "path": "text-generation-inference",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/text-generation-inference",
 "desc": "TGI inference framework for LLM",
 "updated": "2025-06-12",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/text-generation-inference.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/text-generation-inference.git"
 },
 {
-"id": 2040,
 "name": "tilelang",
 "path": "tilelang",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/tilelang",
 "desc": "",
 "updated": "2026-06-04",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/tilelang.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/tilelang.git"
 },
 {
-"id": 1629,
 "name": "torch-bincount",
 "path": "torch-bincount",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-bincount",
 "desc": "",
 "updated": "2025-10-09",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-bincount.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-bincount.git"
 },
 {
-"id": 151,
 "name": "torch-cluster",
 "path": "torch-cluster",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-cluster",
 "desc": "",
 "updated": "2025-09-08",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-cluster.git",
 "dtk": [
 "23.10",
 "23.04",
 "22.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-cluster.git"
 },
 {
-"id": 1680,
 "name": "torch-harmonics",
 "path": "torch-harmonics",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-harmonics",
 "desc": "",
 "updated": "2025-09-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-harmonics.git",
-"dtk": []
+"dtk": [
+"25.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-harmonics.git"
 },
 {
-"id": 150,
 "name": "torch-scatter",
 "path": "torch-scatter",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-scatter",
 "desc": "",
 "updated": "2025-09-04",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-scatter.git",
 "dtk": [
 "23.10",
 "23.04",
 "22.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-scatter.git"
 },
 {
-"id": 153,
 "name": "torch-sparse",
 "path": "torch-sparce",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-sparce",
 "desc": "",
 "updated": "2025-09-22",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-sparce.git",
 "dtk": [
 "23.10",
 "23.04",
 "22.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-sparce.git"
 },
 {
-"id": 154,
 "name": "torch-spline-conv",
 "path": "torch-spline-conv",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torch-spline-conv",
 "desc": "",
 "updated": "2025-09-04",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-spline-conv.git",
 "dtk": [
 "23.10",
 "23.04",
 "22.04.2"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torch-spline-conv.git"
 },
 {
-"id": 936,
 "name": "torchani",
 "path": "torchani",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torchani",
 "desc": "",
 "updated": "2025-09-10",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torchani.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torchani.git"
 },
 {
-"id": 189,
 "name": "Torchaudio",
 "path": "torchaudio",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/torchaudio",
 "desc": "",
 "updated": "2026-03-04",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torchaudio.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/torchaudio.git"
 },
 {
-"id": 2180,
 "name": "TransformerEngine",
 "path": "TransformerEngine",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/TransformerEngine",
 "desc": "",
 "updated": "2026-03-12",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/TransformerEngine.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/TransformerEngine.git"
 },
 {
-"id": 677,
 "name": "Uni-Core",
 "path": "Uni-Core",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/Uni-Core",
 "desc": "",
 "updated": "2025-05-30",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/Uni-Core.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/Uni-Core.git"
 },
 {
-"id": 842,
 "name": "unsloth",
 "path": "unsloth",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/unsloth",
 "desc": "unsloth框架基于triton优化模型训练速度和显存占用，使用Unsloth微调Mistral、Gemma、Llama时,速度可提高2-5倍,内存使用可减少70%!",
 "updated": "2024-08-05",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/unsloth.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/unsloth.git"
 },
 {
-"id": 1762,
 "name": "veTurboIO",
 "path": "veturboio",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/veturboio",
 "desc": "",
 "updated": "2025-09-30",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/veturboio.git",
 "dtk": [
 "25.04"
-]
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/veturboio.git"
 },
 {
-"id": 184,
 "name": "vision",
 "path": "vision",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/vision",
 "desc": "",
 "updated": "2025-09-09",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vision.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vision.git"
 },
 {
-"id": 2219,
 "name": "vllm-omni",
 "path": "vllm-omni",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/vllm-omni",
 "desc": "vLLM 最初是为支持文本生成任务的大型语言模型而设计的。vLLM-Omni 是一个框架，它将 vLLM 的支持扩展到全模态模型推理和服务的领域。",
 "updated": "2026-06-23",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vllm-omni.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vllm-omni.git"
 },
 {
-"id": 2642,
 "name": "vllm_cscc",
 "path": "vllm_cscc",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/vllm_cscc",
 "desc": "",
 "updated": "2026-05-11",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vllm_cscc.git",
-"dtk": []
+"dtk": [],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/vllm_cscc.git"
 },
 {
-"id": 197,
 "name": "Warpctc",
 "path": "warpctc",
 "url": "https://developer.sourcefind.cn/codes/OpenDAS/warpctc",
 "desc": "A fast parallel implementation of CTC, on both CPU and GPU.",
 "updated": "2023-06-26",
-"clone": "https://developer.sourcefind.cn/codes/OpenDAS/warpctc.git",
-"dtk": []
+"dtk": [
+"23.04"
+],
+"clone": "https://developer.sourcefind.cn/codes/OpenDAS/warpctc.git"
 }
 ]
